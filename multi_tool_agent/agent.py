@@ -1,3 +1,8 @@
+import os
+from dotenv import load_dotenv
+
+load_dotenv()  # reads variables from a .env file and sets them in os.environ
+
 import datetime
 from zoneinfo import ZoneInfo
 from google.adk.agents import Agent
@@ -56,7 +61,7 @@ def get_current_time(city: str) -> dict:
 
 root_agent = Agent(
     name="weather_time_agent",
-    model="gemini-2.5-flash",
+    model="gemini-2.5-flash", # gemini-2.5-flash-native-audio-preview-09-2025
     description=(
         "Agent to answer questions about the time and weather in a city."
     ),
