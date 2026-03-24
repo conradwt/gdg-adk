@@ -8,7 +8,7 @@ from zoneinfo import ZoneInfo
 import requests
 from geopy.geocoders import Nominatim
 from google.adk.agents import Agent
-from .us_cities import get_timezone_for_city
+from us_cities import get_timezone_for_city
 
 # Initialize geocoder
 geolocator = Nominatim(user_agent="gdg_weather_agent")

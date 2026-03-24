@@ -7,7 +7,9 @@
 
 ## Agents
 
-- multi_tool_agent
+- multi_tool_agent - Gemini 2.5 Flash [ Native Audio Preview 09-2025 ]
+
+- multi_tool_agent_local - Gemma 3 27B via LM Studio
 
 ## References
 
